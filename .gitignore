@@ -51,3 +51,20 @@ next-env.d.ts
 storybook-static
 
 /.tmp
+
+# --- appended by backup automation (safety baseline) ---
+node_modules/
+dist/
+out/
+build/
+.next/
+.turbo/
+.vercel/
+.env
+.env.local
+.env.*.local
+*.env
+.env.production
+# allow example env files
+!.env.example
+!.env.local.example
