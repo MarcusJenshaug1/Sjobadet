@@ -23,7 +23,7 @@ For å starte Storybook lokalt, kjør:
 ```bash
 npm run storybook
 ```
-Dette åpner et dashboard på `http://localhost:6006`.
+Dette åpner et dashboard på `http://localhost:3343`.
 
 ### Hostet Storybook (/storybook)
 Storybook bygges statisk til `public/storybook` via:
@@ -42,7 +42,7 @@ Nye komponenter skal alltid ha en tilhørende `.stories.tsx`-fil i samme mappe.
 - UI system og regler: [docs/ui-system.md](docs/ui-system.md)
 - Global UI audit: [docs/ui-audit.md](docs/ui-audit.md)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3340](http://localhost:3340) with your browser to see the result.
 
 ## Yr badetemperaturer (nærmeste) + Open-Meteo fallback
 

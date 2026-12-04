@@ -4,7 +4,7 @@
  * and cached in the Edge (CDN) and Server (ISR).
  */
 
-const BASE_URL = process.env.SITE_URL || 'http://localhost:3000';
+const BASE_URL = process.env.SITE_URL || 'http://localhost:3340';
 
 async function warmRoutes() {
     console.log(`🚀 Starting cache warming for ${BASE_URL}...`);
